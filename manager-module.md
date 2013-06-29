@@ -2,6 +2,12 @@
 -----------
 This class implements the core methods of quicklauncher.
 
+    from quicklauncher.manager import Manager
+    man = Manager()
+    items = man.find("launcher")
+    if len(items):
+        man.call(items[0])
+
 ### Manager.`data`
 Gives read access to all the gathered by `scan()`. `data` implements a cache system to speedup calculations so we must access to the commands/scripts via this attribute and call `scan()` only to refresh the cache.
 
@@ -15,7 +21,7 @@ Gives read/write access to the maximum number of items listed on quicklauncher m
 Scans softimage commands (without arguments or with default values) and the scripts located at `script_dir`.
 
 ### Manager.`find(word)`
-Returns `data` keys than contain `word`, it's used to filter out items on the menu.
+Returns a `list` of keys containing `word`, it's used to filter out items on the menu.
 
 ### Manager.execute(key)
 Look at the script/command associated to the key on `data` and execute it.
