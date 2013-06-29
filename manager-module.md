@@ -8,7 +8,7 @@ This module implements the core functionality of quicklauncher.
     man = Manager()
     items = man.find("launcher")
     if len(items):
-        man.call(items[0])
+        man.execute(items[0])
 
 ### Manager.`data`
 Gives read access to all the gathered by `scan()`. `data` implements a cache system to speedup calculations so we must access to the commands/scripts via this attribute and call `scan()` only to refresh the cache.
