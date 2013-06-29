@@ -25,5 +25,5 @@ Scans softimage commands (without arguments or with default values) and the scri
 ### Manager.`find(word)`
 Returns a `list` of keys containing `word`, it's used to filter out items on the menu.
 
-### Manager.execute(key)
+### Manager.`execute(key)`
 Look at the script/command associated to the key on `data` and execute it.
