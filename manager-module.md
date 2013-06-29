@@ -18,4 +18,4 @@ Scans softimage commands (without arguments or with default values) and the scri
 Returns `data` keys than contain `word`, it's used to filter out items on the menu.
 
 ### Manager.execute(key)
-Look at data for key and execute the script/command on Softimage.
+Look at the script/command associated to the key on `data` and execute it.
