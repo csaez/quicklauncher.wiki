@@ -1,8 +1,10 @@
+This module implements the core functionality of quicklauncher.
+
 `Manager()`
 -----------
-This class implements the core methods of quicklauncher.
 
     from quicklauncher.manager import Manager
+    
     man = Manager()
     items = man.find("launcher")
     if len(items):
