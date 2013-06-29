@@ -15,9 +15,11 @@ Gives read access to all the gathered by `scan()`. `data` implements a cache sys
 
 ### Manager.`script_dir`
 Gives read/write access to the directory where `scan()` looks for scripts. By default is assigned to `HOME`/quicklauncher/scripts (where `HOME` is your OS user directory).
+This value is internally stored on the preference file (`HOME`/quicklauncher/preferences.json)
 
 ### Manager.`limit`
 Gives read/write access to the maximum number of items listed on quicklauncher menu.
+This value is internally stored on the preference file (`HOME`/quicklauncher/preferences.json)
 
 ### Manager.`scan()`:
 Scans softimage commands (without arguments or with default values) and the scripts located at `script_dir`.
