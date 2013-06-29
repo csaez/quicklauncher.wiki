@@ -1,5 +1,5 @@
-`Manager`
----------
+`Manager()`
+-----------
 This class implements the core methods of quicklauncher.
 
 ### Manager.`data`
