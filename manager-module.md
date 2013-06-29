@@ -14,12 +14,18 @@ This module implements the core functionality of quicklauncher.
 Gives read access to all the gathered by `scan()`. `data` implements a cache system to speedup calculations so we must access to the commands/scripts via this attribute and call `scan()` only to refresh the cache.
 
 ### Manager.`script_dir`
-Gives read/write access to the directory where `scan()` looks for scripts. By default is assigned to `HOME`/quicklauncher/scripts (where `HOME` is your OS user directory).
-This value is internally stored on the preference file (`HOME`/quicklauncher/preferences.json)
+Gives read/write access to the directory where `scan()` looks for scripts, by default it's assigned to `HOME`/quicklauncher/scripts directory.
+
+This value is internally stored on `HOME`/quicklauncher/preferences.json file.
+
+> `HOME` = user's home directory.
 
 ### Manager.`limit`
 Gives read/write access to the maximum number of items listed on quicklauncher menu.
-This value is internally stored on the preference file (`HOME`/quicklauncher/preferences.json)
+
+This value is internally stored on `HOME`/quicklauncher/preferences.json file.
+
+> `HOME` = user's home directory.
 
 ### Manager.`scan()`:
 Scans softimage commands (without arguments or with default values) and the scripts located at `script_dir`.
