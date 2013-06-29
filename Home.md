@@ -4,4 +4,4 @@ QuickLauncher is a simple menu to find and execute Softimage commands and script
 
 Technical documentation
 -----------------------
-* [manager module](https://github.com/csaez/rigicon/wiki/manager)
+* [manager module](https://github.com/csaez/quicklauncher/wiki/manager-module)
