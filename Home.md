@@ -1,6 +1,6 @@
-Welcome to the quicklauncher wiki!
-
-QuickLauncher is a simple menu to find and execute Softimage commands and scripts.
+Ussage
+------
+* [Quick overview](http://vimeo.com/82227469)
 
 Technical documentation
 -----------------------
