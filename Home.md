@@ -1,4 +1,4 @@
-Ussage
+Usage
 ------
 * [Quick overview](http://vimeo.com/82227469)
 
